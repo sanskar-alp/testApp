@@ -14,3 +14,6 @@ spring:
   data:
     mongodb:
       uri: mongodb://localhost:27017/testdb
+
+
+core-banking: ${CIF_ACCOUNT_MAPPING:"{"cfffa9f4-f869-4b27-a376-518c6c3d7c7c":{"glCode":"1001","accntNo":"ACC001"},"cfffa9f4-f869-4b27-a376-518c6c3d7c70":{"glCode":"1002","accntNo":"ACC002"}}"}
